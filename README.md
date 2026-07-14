@@ -46,3 +46,4 @@ These are intentional. They are the reason the repo exists.
 - **Shared mutable state** — module-level variables in `shared_state.py` leak across tests.
 - **Duplicate flows** — several login tests exercise a near-identical action sequence.
 - **CI signal** — the checkout and legacy tests are flaky, slow, and retried.
+# robot_repo
