@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-07-06T02:14:00Z",
+  "pipeline": "nightly-regression",
+  "windowDays": 30,
+  "tests": [
+    {
+      "file": "tests/checkout_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Complete Guest Checkout Journey End To End",
+      "runs": 30,
+      "flakeRate": 0.22,
+      "retries": 4,
+      "failureRate": 0.18,
+      "avgDurationSec": 214
+    },
+    {
+      "file": "tests/checkout_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Legacy Portal Still Reachable",
+      "runs": 30,
+      "flakeRate": 0.31,
+      "retries": 5,
+      "failureRate": 0.35,
+      "avgDurationSec": 96
+    },
+    {
+      "file": "tests/checkout_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Cart Badge Updates When Item Added",
+      "runs": 30,
+      "flakeRate": 0.11,
+      "retries": 3,
+      "failureRate": 0.07,
+      "avgDurationSec": 52
+    },
+    {
+      "file": "tests/login_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Valid User Can Sign In",
+      "runs": 30,
+      "flakeRate": 0.08,
+      "retries": 1,
+      "failureRate": 0.04,
+      "avgDurationSec": 38
+    },
+    {
+      "file": "tests/login_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Invalid Password Shows An Error",
+      "runs": 30,
+      "flakeRate": 0.17,
+      "retries": 2,
+      "failureRate": 0.09,
+      "avgDurationSec": 33
+    },
+    {
+      "file": "tests/login_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Locked Out User Is Rejected",
+      "runs": 30,
+      "flakeRate": 0.05,
+      "retries": 0,
+      "failureRate": 0.26,
+      "avgDurationSec": 30
+    },
+    {
+      "file": "tests/search_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Search Returns Matching Products",
+      "runs": 30,
+      "flakeRate": 0.02,
+      "retries": 0,
+      "failureRate": 0.01,
+      "avgDurationSec": 21
+    },
+    {
+      "file": "tests/search_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Search With No Matches Shows Empty State",
+      "runs": 30,
+      "flakeRate": 0.0,
+      "retries": 0,
+      "failureRate": 0.0,
+      "avgDurationSec": 19
+    },
+    {
+      "file": "tests/search_tests.robot",
+      "framework": "robot-framework",
+      "testName": "Category Filter Narrows Results",
+      "runs": 30,
+      "flakeRate": 0.03,
+      "retries": 0,
+      "failureRate": 0.02,
+      "avgDurationSec": 24
+    }
+  ]
+}
